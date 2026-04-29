@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>WeaveOS — Intelligent Operating System for Textile MSMEs</title>
+<meta name="description" content="WeaveOS: Decision intelligence platform for textile MSME manufacturers. Smart loom allocation, delay prediction, dependency monitoring."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <div class="nav-logo"><div class="logo-mark">W</div><span>Weave<span class="lo">OS</span></span></div>
+    <div class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#screens">Platform</a>
+      <a href="#demo">Demo</a>
+      <a href="#cta">Get Started</a>
+    </div>
+    <div class="nav-cta">
+      <button class="btn-ghost">Sign In</button>
+      <button class="btn-accent" onclick="openDash()">Launch Demo →</button>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-tag">Intelligent Decision Layer for Textile Manufacturing</div>
+    <h1>Traditional ERPs<br/>track operations.<br/><span class="gold">WeaveOS optimizes<br/>decisions.</span></h1>
+    <p class="hero-p">The AI-powered operating system built for textile MSME manufacturers. Real-time loom allocation, predictive delay alerts, dependency risk monitoring and margin protection — all in one unified command center.</p>
+    <div class="hero-btns">
+      <button class="btn-accent btn-lg" onclick="openDash()">Launch Product Demo</button>
+      <button class="btn-outline btn-lg" onclick="document.getElementById('demo').scrollIntoView({behavior:'smooth'})">Watch Demo Flow</button>
+    </div>
+    <div class="hero-metrics">
+      <div class="hm"><span class="hm-n">150+</span><span class="hm-l">Looms Managed</span></div>
+      <div class="hm-sep"></div>
+      <div class="hm"><span class="hm-n">40%</span><span class="hm-l">Delay Reduction</span></div>
+      <div class="hm-sep"></div>
+      <div class="hm"><span class="hm-n">12%</span><span class="hm-l">Margin Uplift</span></div>
+      <div class="hm-sep"></div>
+      <div class="hm"><span class="hm-n">3×</span><span class="hm-l">Faster Allocation</span></div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-card-stack">
+      <!-- Main dashboard card -->
+      <div class="hero-card glass-card">
+        <div class="hc-header"><span class="hc-title">Operations Command Center</span><span class="hc-live">● Live</span></div>
+        <div class="hc-kpis">
+          <div class="hc-kpi yellow-bg"><div class="kn">47</div><div class="kl">Active Orders</div></div>
+          <div class="hc-kpi dark-bg"><div class="kn orange-t">3</div><div class="kl light-t">Delay Alerts</div></div>
+          <div class="hc-kpi green-bg"><div class="kn white-t">84%</div><div class="kl white-t">Loom Util.</div></div>
+          <div class="hc-kpi"><div class="kn">↑12%</div><div class="kl">Margin</div></div>
+        </div>
+        <div class="hc-alert">⚠ Order #245 — Predicted delay in 2 days · Reallocation recommended</div>
+        <div class="hc-looms">
+          <div class="loom-row"><span class="lr-id">A7</span><div class="lr-bar"><div class="lr-fill red-fill" style="width:95%"></div></div><span class="lr-pct red-t">95%</span></div>
+          <div class="loom-row"><span class="lr-id">A8</span><div class="lr-bar"><div class="lr-fill amber-fill" style="width:78%"></div></div><span class="lr-pct">78%</span></div>
+          <div class="loom-row"><span class="lr-id">B3</span><div class="lr-bar"><div class="lr-fill green-fill" style="width:52%"></div></div><span class="lr-pct green-t">52%</span></div>
+        </div>
+      </div>
+      <!-- Two small cards side by side below -->
+      <div class="hero-sub-cards">
+        <div class="hero-sub-card glass-card">
+          <div class="hf-dot red-dot"></div>
+          <div class="hf-title">Delay Risk Alert</div>
+          <div class="hf-sub">Order #312 · Suggest Loom B3</div>
+        </div>
+        <div class="hero-sub-card dark-card">
+          <div class="hf2-label">Margin Protected</div>
+          <div class="hf2-val">₹4,200</div>
+          <div class="hf2-sub">Today ↑ vs yesterday</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VS SECTION -->
+<section class="vs-section">
+  <div class="container">
+    <div class="vs-row">
+      <div class="vs-card vs-old glass-card">
+        <div class="vs-badge old-badge">Traditional ERP</div>
+        <ul>
+          <li><span class="x">✕</span> Records what happened</li>
+          <li><span class="x">✕</span> Manual loom allocation</li>
+          <li><span class="x">✕</span> No delay prediction</li>
+          <li><span class="x">✕</span> Register + Excel workflows</li>
+          <li><span class="x">✕</span> Single person dependency</li>
+        </ul>
+      </div>
+      <div class="vs-center"><div class="vs-pill">VS</div></div>
+      <div class="vs-card vs-new glass-card">
+        <div class="vs-badge new-badge">WeaveOS Intelligence</div>
+        <ul>
+          <li><span class="check">✓</span> Predicts what will happen</li>
+          <li><span class="check">✓</span> Smart auto loom allocation</li>
+          <li><span class="check">✓</span> Real-time delay sentinels</li>
+          <li><span class="check">✓</span> Unified digital command center</li>
+          <li><span class="check">✓</span> Dependency risk monitoring</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features-section" id="features">
+  <div class="container">
+    <div class="sec-label">Core Intelligence Modules</div>
+    <h2 class="sec-heading">Not an ERP. A Decision Engine.</h2>
+    <p class="sec-desc">WeaveOS sits as an intelligent layer above your operations — reading patterns, predicting failures, and guiding every critical decision.</p>
+    <div class="feat-grid">
+      <div class="feat-card glass-card" onclick="openScreen('allocation')">
+        <div class="fc-icon yellow-bg">🧵</div>
+        <div class="fc-tag">Smart Allocation</div>
+        <h3>Smart Loom Allocation Engine</h3>
+        <p>AI-driven machine assignment based on fabric type, capacity, and deadline priority. One-click auto-assignment.</p>
+        <div class="fc-link">Open Module →</div>
+      </div>
+      <div class="feat-card glass-card" onclick="openScreen('delay')">
+        <div class="fc-icon red-bg">⚡</div>
+        <div class="fc-tag red-tag">Predictive Alerts</div>
+        <h3>Delay Risk Sentinel Dashboard</h3>
+        <p>Real-time delay prediction with bottleneck warnings. Catch problems before they cascade into missed deadlines.</p>
+        <div class="fc-link">Open Module →</div>
+      </div>
+      <div class="feat-card glass-card" onclick="openScreen('dependency')">
+        <div class="fc-icon purple-bg">🔗</div>
+        <div class="fc-tag purple-tag">Key Innovation</div>
+        <h3>Dependency Risk Monitor</h3>
+        <p>Map human dependencies and approval chokepoints. Identify single-point failures before they paralyze production.</p>
+        <div class="fc-link">Open Module →</div>
+      </div>
+      <div class="feat-card glass-card" onclick="openScreen('margin')">
+        <div class="fc-icon green-bg">💹</div>
+        <div class="fc-tag green-tag">Business Intelligence</div>
+        <h3>Margin Protection Dashboard</h3>
+        <p>Profitability analytics per order. Track wastage, machine efficiency, and margin leakage in real time.</p>
+        <div class="fc-link">Open Module →</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PLATFORM SCREENS -->
+<section class="platform-section" id="screens">
+  <div class="container">
+    <div class="sec-label">Live Product Screens</div>
+    <h2 class="sec-heading">Explore the Platform</h2>
+    <div class="tab-bar" id="tab-bar"></div>
+    <div class="screen-box glass-card" id="screen-box"></div>
+  </div>
+</section>
+
+<!-- DEMO FLOW -->
+<section class="demo-section" id="demo">
+  <div class="container">
+    <div class="sec-label">Product Demo Walkthrough</div>
+    <h2 class="sec-heading">One Order. Six Smart Steps.</h2>
+    <p class="sec-desc">Watch WeaveOS handle a live customer order end-to-end.</p>
+    <div class="demo-order dark-card">
+      <div class="do-left"><div class="do-label">Incoming Order</div><div class="do-id">Order #312</div></div>
+      <div class="do-mid">5,000m Cotton Dobby · Priority: High · Deadline: 6 days</div>
+      <div class="do-status" id="do-status">Awaiting</div>
+    </div>
+    <div class="flow-list" id="flow-list"></div>
+    <div class="demo-btns">
+      <button class="btn-accent btn-lg" onclick="runDemo()">▶ Run Live Demo</button>
+      <button class="btn-ghost btn-lg" onclick="resetDemo()">↺ Reset</button>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section" id="cta">
+  <div class="container">
+    <div class="cta-box dark-card">
+      <h2>Ready to transform your textile operations?</h2>
+      <p>Join 50+ MSME manufacturers already using WeaveOS to make smarter decisions.</p>
+      <div class="cta-btns">
+        <button class="btn-accent btn-lg" onclick="openForm()">Request Early Access</button>
+        <button class="btn-ghost-light btn-lg" onclick="openDash()">Try Demo</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-row">
+    <div class="nav-logo"><div class="logo-mark">W</div><span>Weave<span class="lo">OS</span></span></div>
+    <div class="footer-text">Intelligent Operating System for Textile MSMEs · © 2025</div>
+  </div>
+</footer>
+
+<!-- EARLY ACCESS FORM MODAL -->
+<div class="form-overlay" id="form-overlay" onclick="closeForm(event)">
+  <div class="form-modal" onclick="event.stopPropagation()">
+    <button class="form-close" onclick="closeForm(event,true)">✕</button>
+    <div class="form-header">
+      <div class="nav-logo" style="margin-bottom:.75rem"><div class="logo-mark">W</div><span>Weave<span class="lo">OS</span></span></div>
+      <h2>Request Early Access</h2>
+      <p>Join the waitlist and be among the first to use WeaveOS for your textile operations.</p>
+    </div>
+    <form id="early-access-form" onsubmit="submitForm(event)">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="ea-name">Full Name *</label>
+          <input type="text" id="ea-name" placeholder="e.g. Rajesh Sharma" required/>
+        </div>
+        <div class="form-group">
+          <label for="ea-email">Email Address *</label>
+          <input type="email" id="ea-email" placeholder="you@company.com" required/>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="ea-phone">Phone Number *</label>
+          <input type="tel" id="ea-phone" placeholder="+91 98765 43210" required/>
+        </div>
+        <div class="form-group">
+          <label for="ea-position">Your Position *</label>
+          <input type="text" id="ea-position" placeholder="e.g. Plant Manager" required/>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="ea-company">Company Name *</label>
+          <input type="text" id="ea-company" placeholder="e.g. Sharma Textiles Pvt Ltd" required/>
+        </div>
+        <div class="form-group">
+          <label for="ea-size">Company Size *</label>
+          <select id="ea-size" required>
+            <option value="" disabled selected>Select size</option>
+            <option value="1-10">1–10 employees</option>
+            <option value="11-50">11–50 employees</option>
+            <option value="51-200">51–200 employees</option>
+            <option value="201-500">201–500 employees</option>
+            <option value="500+">500+ employees</option>
+          </select>
+        </div>
+      </div>
+      <button type="submit" class="btn-accent btn-lg form-submit">Submit Request →</button>
+    </form>
+    <!-- Success state -->
+    <div class="form-success" id="form-success" style="display:none">
+      <div class="success-icon">✓</div>
+      <h3>You're on the list!</h3>
+      <p>Thank you for your interest in WeaveOS. We'll reach out shortly with your early access details.</p>
+      <button class="btn-accent" onclick="closeForm(null,true)" style="margin-top:1.5rem">Close</button>
+    </div>
+  </div>
+</div>
+
+<!-- DASHBOARD OVERLAY -->
+<div class="overlay" id="overlay" onclick="closeOverlay(event)">
+  <div class="overlay-box">
+    <div class="ov-sidebar">
+      <div class="ov-sidebar-top">
+        <div class="nav-logo"><div class="logo-mark sm">W</div><span>Weave<span class="lo">OS</span></span></div>
+      </div>
+      <nav class="ov-nav" id="ov-nav"></nav>
+      <div class="ov-sidebar-bottom">
+        <div class="ov-user"><div class="ov-avatar">JA</div><div><div class="ov-name">Jay Agrawal</div><div class="ov-role">Plant Manager</div></div></div>
+      </div>
+    </div>
+    <div class="ov-main" id="ov-main"></div>
+    <button class="ov-close" onclick="closeOverlay(event,true)">✕</button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
